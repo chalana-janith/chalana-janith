@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Chalana Janith 👋
 
-<!--
-**chalana-janith/chalana-janith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering undergraduate at ICBT Campus, Sri Lanka.
+I enjoy building practical software and learning how real-world systems are designed.
 
-Here are some ideas to get you started:
+### 🛠️ Tech I Use
+- **Languages:** C++, Java
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- Python
+- Web development (HTML, CSS, JavaScript)
+- Databases (MySQL)
+- Object-oriented programming
+- Data structures and algorithms
+
+### 📫 Connect With Me
+- GitHub: [@chalana-janith](https://github.com/chalana-janith)
